@@ -47,7 +47,7 @@ author:
 - given: Jana
   family: Eder
 - given: Ivana
-  family: Janı́čková
+  family: Janíčková
 - given: Robert
   family: Janiczek
 - given: Peter
